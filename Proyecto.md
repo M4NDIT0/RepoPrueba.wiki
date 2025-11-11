@@ -1,7 +1,4 @@
 # Definición del proyecto
 
-En este apartado puedes ver la explicacion del proyecto
+Este proyecto es principalmente para practicar la administracion y el uso de github
 
-## Índice de navegación
-
-[Explicación del proyecto](/proyecto.md)
